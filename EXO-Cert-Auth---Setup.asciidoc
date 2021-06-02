@@ -1,0 +1,7 @@
+# Getting Started with Certificate Based Authentication for the Exchange Online On-Demand Assessment.
+
+Office 365 Exchange On-Demand Assessment provides configuration guidance for Exchange Online, highlighting recommended changes to secure and optimise the service, helping you get the most out of your Office 365 investment. Certificate based authentication will enable administrators to protect their accounts with MFA without needing to manually run the assessment, as no user interaction is required once completed.
+
+## Prerequisites
+In order to take advantage of the On-Demand Assessment for Exchange Online with Certificate Authentication, you must have first completed the [Key Prerequisites](https://docs.microsoft.com/en-us/services-hub/health/getting-started-exo?source=docs) as this will firstly ensure the environment is setup, but also give the mechanism a fall back method for connecting to Exchange Online if required.
+
